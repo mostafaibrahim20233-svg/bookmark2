@@ -1,0 +1,31 @@
+body {
+    background-color: #F7ECDE;
+    font-family: "Poetsen One", sans-serif;
+}
+
+.crud-form {
+    box-shadow: 0em 0em 1em 0.2em lavender;
+}
+
+input,
+textarea {
+    border: none !important;
+}
+
+.section-form {
+    border-width: 2px 0 2px 0;
+    border-style: dotted;
+    border-color: #352e28;
+}
+
+.btn-eye::after {
+    content: ' Visit';
+}
+
+.btn-delete::after {
+    content: ' Delete';
+}
+
+::selection{
+    background-color: #FEC260;
+}
